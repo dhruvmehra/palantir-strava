@@ -1,0 +1,34 @@
+# Secrets — NEVER COMMIT
+.env
+.env.*
+!.env.example
+strava_tokens.json
+.strava-tokens
+
+# Local data warehouse — your personal activities live here
+*.duckdb
+*.duckdb.wal
+*.sqlite
+
+# Generated personal artifacts (Wrap, Motivator, training plans, GPS art)
+wrap.png
+wrap/
+motivator.png
+motivator/
+training-plan-*.pdf
+anu-*.gpx
+anu-*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.uv/
+dist/
+build/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
